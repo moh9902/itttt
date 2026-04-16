@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #eeeeee;
+  color: #111;
+}
+
+/* header */
+.site-header {
+  background-color: #dddddd;
+  padding: 8px;
+  border-bottom: 2px solid #999;
+}
+
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+.branding {
+  margin: 0;
+  color: #333;
+}
+
+/* nav */
+.site-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.site-nav li {
+  display: inline;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: blue;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.site-nav a:hover {
+  color: red;
+}
+
+/* main */
+main {
+  padding: 15px;
+}
+
+/* cards */
+.card {
+  background-color: #ffffff;
+  border: 2px solid #aaa;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+/* table */
+table {
+  width: 100%;
+  border: 2px solid #999;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 4px;
+  font-size: 13px;
+}
+
+th {
+  background-color: #cccccc;
+}
+
+/* form */
+input, textarea {
+  width: 100%;
+  margin-bottom: 4px;
+  border: 1px solid #999;
+  padding: 4px;
+}
+
+button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+}
+
+/* footer */
+.site-footer {
+  text-align: center;
+  padding: 8px;
+  background-color: #dddddd;
+  font-size: 12px;
+}
+
